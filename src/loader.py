@@ -7,7 +7,7 @@ def load_transactions(path):
     return df
 
 if __name__ == "__main__":
-    df = load_transactions("../data/sample_transactions.csv")
+    df = load_transactions("data/sample_transactions.csv")
     print(df.head(10))
     print("\n")
     print(df.info())
